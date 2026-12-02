@@ -1,0 +1,1 @@
+{"description":"make.fun Drama Queen Houseplant bounty entry: a single dramatic line from an unwatered houseplant.","name":"makefun-drama-houseplant","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
